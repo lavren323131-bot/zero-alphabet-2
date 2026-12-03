@@ -9,7 +9,6 @@ on:
 
 jobs:
   build:
-    name: Build Android APK
     runs-on: ubuntu-latest
 
     steps:
@@ -29,3 +28,4 @@ jobs:
           name: zero-alphabet-2-apk
           path: ${{ steps.buildozer.outputs.filename }}
           if-no-files-found: error
+
